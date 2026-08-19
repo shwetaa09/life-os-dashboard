@@ -2,7 +2,7 @@
 
 
 $ whoami
-> a developer who got tired of doomscrolling and built a dashboard to call it out
+> Shweta Chaubey — AI Builder Track, MirAI School of Technology, Summer Internship 2026
 
 $ cat mission.txt
 > visualize screen time. get roasted by AI. touch grass.
@@ -12,11 +12,13 @@ $ cat mission.txt
 
 ## > overview
 
-*Life-OS* is a Streamlit dashboard that ingests daily screen time data and hands it
-to *Gemini* to act as a brutal-but-fair personal life coach. It doesn't just tell you
-to "use your phone less" — it looks at exactly where your time went and suggests
-real-world replacements for it. It also generates a *Guilt-Trip Avatar* that visually
-represents how your day actually went.
+Digital addiction is easy to joke about and hard to actually fix. *Life-OS* is my
+attempt at a dashboard that doesn't just show you a chart and call it a day — it hands
+your screen time data to *Gemini* and asks it to act like a coach who's actually paying
+attention. It calls out exactly which app ate your time, and instead of the generic
+"use your phone less," it suggests specific real-world things to do instead. It also
+generates a *Guilt-Trip Avatar* — a small AI-generated image that visually represents
+how the day actually went.
 
 ---
 
@@ -50,7 +52,7 @@ python-dotenv   # env var management
 
 bash
 # 1. clone the repo
-git clone <your-repo-url>
+git clone https://github.com/shwetaa09/life-os-dashboard.git
 cd life-os-dashboard
 
 # 2. install dependencies
@@ -72,7 +74,7 @@ streamlit run app.py
 
 life-os-dashboard/
 ├── app.py              # main Streamlit application
-├── screentime.csv       # 14-day synthetic screen time dataset
+├── screentime.csv       # 14-day screen time dataset
 ├── requirements.txt     # python dependencies
 ├── .env.example          # template for your Gemini API key
 ├── .gitignore
@@ -104,6 +106,21 @@ Deployed on *Streamlit Community Cloud*. To deploy your own:
    GEMINI_API_KEY = "your_key_here"
 5. deploy
 
+
+🔗 *Live Demo:* [Try it here](PASTE_YOUR_STREAMLIT_URL_HERE)
+
+---
+
+## > learnings
+
+Building this taught me more about prompt engineering than I expected. Getting Gemini
+to give specific advice — naming the actual app and minutes instead of saying "cut
+back on screen time" — took a few rounds of rewriting the system prompt with stricter
+instructions. Midway through the project, Google also deprecated the gemini-2.0-flash
+model I'd started with, which was a good reminder to keep an eye on API changelogs
+even for a capstone project. The Guilt-Trip Avatar was the most fun part to build —
+watching Gemini describe your day as either "a focused warrior" or "a zombie glued
+to a phone" never got old.
 
 ---
 
