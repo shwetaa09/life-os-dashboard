@@ -107,8 +107,7 @@ Deployed on *Streamlit Community Cloud*. To deploy your own:
 5. deploy
 
 
-🔗 *Live Demo:* [Try it here](PASTE_YOUR_STREAMLIT_URL_HERE)
-
+🔗 *Live Demo:* [Try it here](https://life-os-dashboard-vc8rt8dauyxenidsgl8oou.streamlit.app)
 ---
 
 ## > learnings
